@@ -1,0 +1,18 @@
+{
+  "teams": [
+    {
+      "teamName": "TeamAlpha",
+      "teamConfig": "team_alpha_apps.json",
+      "teamGroup": "group_alpha",
+      "teamHighBot": "bot_token_alpha",
+      "teamParentId": "parent_alpha"
+    },
+    {
+      "teamName": "TeamBeta",
+      "teamConfig": "team_beta_apps.json",
+      "teamGroup": "group_beta",
+      "teamHighBot": "bot_token_beta",
+      "teamParentId": "parent_beta"
+    }
+  ]
+}
