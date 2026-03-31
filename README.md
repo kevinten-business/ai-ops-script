@@ -1,10 +1,18 @@
 # AI Ops Script
 
-**智能化运维脚本体系** — 企业级 AIOps 自动化运维框架
+<p align="center">
+  <img src="docs/images/hero-banner.png" alt="AI Ops Script - 智能化运维脚本体系" width="800"/>
+</p>
 
-[![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
-[![Tests](https://img.shields.io/badge/tests-89%20passed-brightgreen.svg)](#testing)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+<p align="center">
+  <strong>智能化运维脚本体系</strong> — 企业级 AIOps 自动化运维框架
+</p>
+
+<p align="center">
+  <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/python-3.9%2B-blue.svg" alt="Python 3.9+"/></a>
+  <a href="#testing"><img src="https://img.shields.io/badge/tests-89%20passed-brightgreen.svg" alt="Tests"/></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green.svg" alt="License"/></a>
+</p>
 
 通过统一的脚本框架和 AI 增强技术，实现从传统人工运维到智能化自动化的转变。支持多团队并行分析、LLM 根因分析、分级通知路由和自动报告生成。
 
@@ -62,6 +70,12 @@ graph TD
     style NTF fill:#D0021B,color:#fff
     style RPT fill:#417505,color:#fff
 ```
+
+<p align="center">
+  <img src="docs/images/architecture-overview.png" alt="多团队 AI 分析与分级通知架构" width="600"/>
+  <br/>
+  <em>多团队数据汇聚 → AI 智能分析 → 分级通知路由</em>
+</p>
 
 ## 核心设计：渐进式执行架构
 
@@ -431,6 +445,12 @@ print(result.analysis)      # LLM 分析结果
 export AIOPS_LLM__ENABLED=false
 export AIOPS_EXECUTOR__MAX_WORKERS=8
 ```
+
+<p align="center">
+  <img src="docs/images/dashboard-analytics.png" alt="运维分析仪表盘" width="600"/>
+  <br/>
+  <em>错误趋势分析 · 团队性能指标 · 系统健康度 · 告警卡片</em>
+</p>
 
 ## 脚本清单
 
